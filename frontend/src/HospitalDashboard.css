@@ -1,0 +1,279 @@
+
+/* HOSPITAL DASHBOARD */
+
+.hospital-dashboard {
+  min-height: 100vh;
+  background: #f4f8fc;
+  color: #183153;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* NAVBAR */
+
+.hospital-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 7%;
+  background: white;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.hospital-navbar h2 {
+  color: #1769aa;
+  font-size: 25px;
+}
+
+.hospital-navbar div {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.hospital-navbar button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #1769aa;
+  color: white;
+  cursor: pointer;
+}
+
+/* MAIN CONTAINER */
+
+.hospital-container {
+  width: 86%;
+  max-width: 1200px;
+  margin: 40px auto;
+}
+
+.hospital-heading {
+  margin-bottom: 30px;
+}
+
+.hospital-heading h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.hospital-heading p {
+  color: #718096;
+}
+
+/* STATISTICS */
+
+.hospital-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-bottom: 35px;
+}
+
+.hospital-stat {
+  padding: 25px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+  border-left: 5px solid #d94b5b;
+}
+
+.hospital-stat h3 {
+  font-size: 30px;
+  color: #d94b5b;
+}
+
+.hospital-stat p {
+  color: #718096;
+  margin-top: 5px;
+}
+
+/* FORM SECTION */
+
+.blood-form-section,
+.blood-list-section {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.blood-form-section h2,
+.blood-list-section h2 {
+  margin-bottom: 22px;
+  font-size: 23px;
+}
+
+.blood-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.blood-form input,
+.blood-form select {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #dce5ef;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  background: white;
+}
+
+.blood-form input:focus,
+.blood-form select:focus {
+  border-color: #d94b5b;
+}
+
+.blood-form button {
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  background: #d94b5b;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.blood-form button:hover {
+  background: #bd3547;
+}
+
+.blood-form .hospital-cancel-button {
+  background: #718096;
+}
+
+.hospital-message {
+  margin-top: 18px;
+  color: #1769aa;
+  font-weight: 500;
+}
+
+/* BLOOD INVENTORY CARDS */
+
+.blood-inventory-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.blood-inventory-card {
+  padding: 22px;
+  border: 1px solid #e5edf5;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.blood-inventory-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.07);
+}
+
+.blood-icon {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.blood-inventory-card h3 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  color: #d94b5b;
+}
+
+.blood-inventory-card p {
+  font-size: 14px;
+  margin-bottom: 9px;
+  color: #52647a;
+}
+
+/* ACTION BUTTONS */
+
+.blood-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.blood-actions button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 7px;
+  background: #1769aa;
+  color: white;
+  cursor: pointer;
+}
+
+.blood-actions .blood-delete-button {
+  background: #e74c3c;
+}
+
+.blood-actions .blood-delete-button:hover {
+  background: #c0392b;
+}
+
+/* BACK BUTTON */
+
+.hospital-back-button {
+  padding: 12px 22px;
+  border: none;
+  border-radius: 8px;
+  background: #183153;
+  color: white;
+  cursor: pointer;
+  margin-bottom: 30px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+  .blood-inventory-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .hospital-navbar {
+    padding: 15px 5%;
+  }
+
+  .hospital-navbar h2 {
+    font-size: 20px;
+  }
+
+  .hospital-navbar div {
+    gap: 8px;
+    font-size: 12px;
+  }
+
+  .hospital-navbar button {
+    padding: 8px 12px;
+  }
+
+  .hospital-container {
+    width: 92%;
+    margin: 25px auto;
+  }
+
+  .hospital-heading h1 {
+    font-size: 25px;
+  }
+
+  .hospital-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .blood-form-section,
+  .blood-list-section {
+    padding: 20px;
+  }
+
+  .blood-form {
+    grid-template-columns: 1fr;
+  }
+
+  .blood-inventory-grid {
+    grid-template-columns: 1fr;
+  }
+}
